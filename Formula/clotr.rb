@@ -4,32 +4,32 @@ class Clotr < Formula
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/agardenat/clotr/releases/download/v0.95.0"
-    sha256 cellar: :any_skip_relocation, arm64_ventura: "dc7012f228ec0a4987b2b43e052ca5ccfe5c877c2388c338974a02b5344757e0"
-    sha256 cellar: :any_skip_relocation, ventura:       "b06cd811a85145b2a1a0ada2ca88e68f3daebd4b462e07330eace123d0bad276"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "7a6a200470f72b6ae869c5b4ce7efa1f96d4ef3f8a26b652375c3e9ca9552952"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "c2f4b07c3c445e8072e1c3d5228a835db6345ffd1ba8260f47802bc42eb95adc"
+    root_url "https://github.com/agardenat/clotr/releases/download/v0.96.0"
+    sha256 cellar: :any_skip_relocation, arm64_ventura: "2015fb961aac5527a37ac88beb418fbc9c0422f690de3384f0dbd745db423321"
+    sha256 cellar: :any_skip_relocation, ventura:       "364c77ec26f880feae132e6cd965b38b800069dfa10c5e139886926914b136df"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "75bf837d1ff17795ae83765a9544f29d1d49698b11d1b9108c6b346aeb47abb0"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "5225ed09b21cf80fd8b62daad9c3c804cb7e87a9930a30a035bce7a1658d498b"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/agardenat/clotr/releases/download/v0.95.0/clotr_0.95.0_darwin_arm64.tar.gz"
-      sha256 "f1fba3024b55dc020d869dd89798bfa0f81fb1fd686c1b70a162631174cbec94"
+      url "https://github.com/agardenat/clotr/releases/download/v0.96.0/clotr_0.96.0_darwin_arm64.tar.gz"
+      sha256 "d7f5a80aba3a78907ac9bfc68ca2f1fe298362bf1b87b1e1ac3e97efc2d6db76"
     end
     on_intel do
-      url "https://github.com/agardenat/clotr/releases/download/v0.95.0/clotr_0.95.0_darwin_amd64.tar.gz"
-      sha256 "c4c47838e3b9a8201bee2cee97aea51cadde9fe64668fc1ca6adf6812a9bb663"
+      url "https://github.com/agardenat/clotr/releases/download/v0.96.0/clotr_0.96.0_darwin_amd64.tar.gz"
+      sha256 "16ac051fa2bbe11f422d50b1435e131ad15e5712ddca5e6e915eff74dc84cfe3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/agardenat/clotr/releases/download/v0.95.0/clotr_0.95.0_linux_arm64.tar.gz"
-      sha256 "11dc77d8f019b4ac53efaaa36a94fc455a36142411a56b29e039f5b4636fbf09"
+      url "https://github.com/agardenat/clotr/releases/download/v0.96.0/clotr_0.96.0_linux_arm64.tar.gz"
+      sha256 "77c237c5e3398e8b96133c4eb8e6ce0b308b011292d6ecc897866cf09f21610e"
     end
     on_intel do
-      url "https://github.com/agardenat/clotr/releases/download/v0.95.0/clotr_0.95.0_linux_amd64.tar.gz"
-      sha256 "265d60fb82c4b5103b29215503c24a589f6b1970dd42432f66dfd07ff2ad1af3"
+      url "https://github.com/agardenat/clotr/releases/download/v0.96.0/clotr_0.96.0_linux_amd64.tar.gz"
+      sha256 "d69fa8de589b05a45ddedd085277e6610b3392d433088d4f475553e73ccfa3c6"
     end
   end
 
